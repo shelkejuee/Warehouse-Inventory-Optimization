@@ -18,7 +18,8 @@ The analysis was performed using Excel for data preparation and Power BI with DA
   [Download PBIX]()
 
 - Dashboard Screenshot:
- [download screenshot](<img width="896" height="497" alt="Warehouse inventory" src="https://github.com/user-attachments/assets/e1b87b94-7f54-412e-8d9c-43f8f0c4d275" />)
+  <img width="896" height="497" alt="Warehouse inventory" src="https://github.com/user-attachments/assets/e1b87b94-7f54-412e-8d9c-43f8f0c4d275" />
+
 
 
 # Key Insights
